@@ -8,8 +8,14 @@
 * Max Walking Speed:
 
 # Performance
-## Test
+## Test 1
 * Number of env: 16 
 * Number of arenas: 16
 * Util: CPU ~26%
 * Time: 100mio episodes ~14 Hours
+
+## Test 2
+* Number of env: 6
+* Number of arenas: 16
+* Util: CPU ?%
+* Time: 290mio episodes ~48Hours
