@@ -1,7 +1,7 @@
 # Generalization
 * Starting Point: https://lilianweng.github.io/posts/2019-06-23-meta-rl/
 * [Transformers are Meta-Reinforcement Learners](https://arxiv.org/abs/2206.06614)
-* [One Policy to Control Them All: Shared Modular Policies for...](https://arxiv.org/abs/2007.04976)
+* [One Policy to Control Them All: Shared Modular Policies for Agent-Agnostic Control](https://arxiv.org/abs/2007.04976)
 
 # Overview
 * [The State of Sparse Training in Deep Reinforcement Learning](https://arxiv.org/abs/2206.10369)
