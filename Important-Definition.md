@@ -24,3 +24,5 @@
 * Improved Patch Friction: True
 * Solver Type: Projected Gauss Seidel
 * Default Max Angular Speed: 7
+* (Change via script): fixedDeltaTime: 0.008333
+* (Change via script): maximumDeltaTime = 0.01
